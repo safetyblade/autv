@@ -119,6 +119,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 294,Trace Stars,Sport,General Sports,Full,Curated,,Active,"Sports channel featuring athlete, competition and sports-entertainment programming."
 295,LacrosseTV,Sport,Niche & Competition,Channel only,Curated,,Active,"24/7 lacrosse channel with games, highlights and related programming."
 296,Rugby Pass TV,Sport,Niche & Competition,Full,Pluto,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
+298,Zuffa Boxing Prelims,Sport,Wrestling & Combat,Full,Pluto US,,Pending Test,Unverified regional FAST acquisition candidate.
 300,MGM Presents,Movies,Major / Broad Movies,Full,Xumo,,Active,Movie-focused FAST channel with scheduled films or genre collections.
 301,Paramount Movie Channel,Movies,Major / Broad Movies,Full,Pluto,,Active,Movie-focused FAST channel with scheduled films or genre collections.
 302,Universal Movies,Movies,Major / Broad Movies,Full,Xumo,,Active,Movie-focused FAST channel with scheduled films or genre collections.
@@ -219,6 +220,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 542,FilmRise Mysteries,Crime,Crime Drama / Mystery,Full,Roku,,Active,"Crime, investigation, court, mystery or forensic programming."
 545,Universal Crime,Crime,Crime Drama / Mystery,Full,Xumo,,Active,"Crime, investigation, court, mystery or forensic programming."
 546,After the First 48,Crime,True Crime / Investigations,Full,Plex AU,,Active,True-crime documentary coverage following investigations after the initial 48 hours.
+547,True Crime UK,Crime,True Crime / Investigations,Full,Rakuten UK,,Pending Test,Unverified regional FAST acquisition candidate.
 600,Cheers,Comedy,Major / Modern Sitcoms,Full,Pluto,,Active,"Comedy, sitcom or stand-up programming."
 601,Frasier,Comedy,Major / Modern Sitcoms,Full,Pluto,,Active,"Comedy, sitcom or stand-up programming."
 602,King of Queens,Comedy,Major / Modern Sitcoms,Full,Pluto,,Active,"Comedy, sitcom or stand-up programming."
@@ -614,6 +616,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 1249,Ryan and Friends,Kids & Animation,Youth Creator / Gaming,Full,Plex AU,,Active,Children's creator-led entertainment featuring Ryan and related family programming.
 1250,Unspeakable,Kids & Animation,Youth Creator / Gaming,Full,Plex AU,,Active,"Youth creator channel featuring gaming, challenges and family-friendly entertainment."
 1251,Beyblade,Kids & Animation,Kids / Family Animation,Full,Plex GB,Plex AU,Active,Animated action and competitions featuring Beyblade spinning tops.
+1252,Y2Kids TV,Kids & Animation,Kids / Family Animation,Full,Pluto US,,Pending Test,Unverified regional FAST acquisition candidate.
 1300,Stingray Greatest Hits,Music,Hits / Pop / Decades,Full,Plex AU,,Active,"Music videos, performances or genre-based music programming."
 1301,Stingray Hit List,Music,Hits / Pop / Decades,Channel only,Xumo,Samsung,Active,"Music videos, performances or genre-based music programming."
 1302,Stingray Pop Adult,Music,Hits / Pop / Decades,Channel only,Samsung,Plex AU,Active,"Music videos, performances or genre-based music programming."
