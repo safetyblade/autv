@@ -28,9 +28,9 @@ The channel streams are physically approved on the owner's Australian TV and pla
 | Sport | 96 |
 | Movies | 36 |
 | Game Shows | 20 |
-| Crime | 46 |
+| Crime | 44 |
 | Comedy | 44 |
-| Entertainment | 149 |
+| Entertainment | 151 |
 | Reality & Lifestyle | 92 |
 | Factual | 58 |
 | Kids & Animation | 51 |
@@ -261,8 +261,6 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 540 | Cagney & Lacey | Crime | Pluto | Full |
 | 541 | Diagnosis Murder | Crime | Pluto | Full |
 | 542 | FilmRise Mysteries | Crime | Roku | Full |
-| 543 | Hawaii Five-O | Crime | Pluto | Full |
-| 544 | JAG | Crime | Pluto | Full |
 | 545 | Universal Crime | Crime | Xumo | Full |
 | 546 | After the First 48 | Crime | Plex AU | Full |
 | 600 | Cheers | Comedy | Pluto | Full |
@@ -458,6 +456,8 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 846 | Top Gear | Entertainment | Pluto | Full |
 | 847 | Comet TV | Entertainment | Curated | Channel only |
 | 848 | CHARGE! | Entertainment | Curated | Channel only |
+| 849 | Hawaii Five-O | Entertainment | Pluto | Full |
+| 850 | JAG | Entertainment | Pluto | Full |
 | 1000 | Dr. Phil | Reality & Lifestyle | Plex AU | Full |
 | 1001 | Nosey | Reality & Lifestyle | Plex AU | Full |
 | 1002 | Undercover Boss | Reality & Lifestyle | Plex AU | Full |
