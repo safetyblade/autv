@@ -217,8 +217,6 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 540,Cagney & Lacey,Crime,Crime Drama / Mystery,Full,Pluto,,Active,"Crime, investigation, court, mystery or forensic programming."
 541,Diagnosis Murder,Crime,Crime Drama / Mystery,Full,Pluto,,Active,Crime-drama series channel centred on the Diagnosis Murder franchise.
 542,FilmRise Mysteries,Crime,Crime Drama / Mystery,Full,Roku,,Active,"Crime, investigation, court, mystery or forensic programming."
-543,Hawaii Five-O,Crime,Crime Drama / Mystery,Full,Pluto,,Active,"Crime, investigation, court, mystery or forensic programming."
-544,JAG,Crime,Crime Drama / Mystery,Full,Pluto,,Active,"Crime, investigation, court, mystery or forensic programming."
 545,Universal Crime,Crime,Crime Drama / Mystery,Full,Xumo,,Active,"Crime, investigation, court, mystery or forensic programming."
 546,After the First 48,Crime,True Crime / Investigations,Full,Plex AU,,Active,True-crime documentary coverage following investigations after the initial 48 hours.
 600,Cheers,Comedy,Major / Modern Sitcoms,Full,Pluto,,Active,"Comedy, sitcom or stand-up programming."
@@ -414,6 +412,8 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 846,Top Gear,Entertainment,Specialty Entertainment,Full,Pluto,,Active,"Automotive entertainment series featuring cars, challenges and motoring features."
 847,Comet TV,Entertainment,Specialty Entertainment,Channel only,Curated,,Active,"English-language sci-fi, fantasy and cult entertainment channel. NWA Powerrr airs at scheduled times. Owner-approved AUTV trial; Australian playback, rights and guide availability require verification."
 848,CHARGE!,Entertainment,Specialty Entertainment,Channel only,Curated,,Active,"English-language action, crime and adventure entertainment channel. Owner-approved AUTV trial; Australian playback, rights and guide availability require verification."
+849,Hawaii Five-O,Entertainment,Drama & Action Series,Full,Pluto,,Active,"Scripted drama, action or series programming."
+850,JAG,Entertainment,Drama & Action Series,Full,Pluto,,Active,"Scripted drama, action or series programming."
 1000,Dr. Phil,Reality & Lifestyle,People / Work / Unscripted,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 1001,Nosey,Reality & Lifestyle,People / Work / Unscripted,Full,Plex AU,,Active,"Daytime talk and conflict-driven reality programming, including relationship and personal-dispute formats."
 1002,Undercover Boss,Reality & Lifestyle,People / Work / Unscripted,Full,Plex AU,,Active,Workplace reality series following senior executives working anonymously inside their own organisations.
