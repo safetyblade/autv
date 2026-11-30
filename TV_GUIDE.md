@@ -1,7 +1,7 @@
 # AUTV — TV guide and current channel directory
 
-Generated **29 November 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
-The curated source lists **645 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
+Generated **1 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
+The curated source lists **651 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
 
 ## Getting started
 
@@ -27,7 +27,7 @@ The channel streams are physically approved on the owner's Australian TV and pla
 | News | 24 |
 | Sport | 96 |
 | Movies | 36 |
-| Game Shows | 20 |
+| Game Shows | 26 |
 | Crime | 44 |
 | Comedy | 44 |
 | Entertainment | 151 |
@@ -35,7 +35,7 @@ The channel streams are physically approved on the owner's Australian TV and pla
 | Factual | 58 |
 | Kids & Animation | 51 |
 | Music | 29 |
-| **Curated FAST/IPTV total** | **645** |
+| **Curated FAST/IPTV total** | **651** |
 
 The six Australian TV rows above are app-managed and not counted in this FAST/IPTV CSV total.
 
@@ -210,7 +210,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 408 | 25 Words or Less | Game Shows | Xumo | Full |
 | 409 | WipeoutXtra | Game Shows | Plex AU | Full |
 | 410 | Robot Wars by Mech+ | Game Shows | Plex AU | Full |
-| 411 | Xumo Free Game Show TV | Game Shows | Xumo | Full |
+| 411 | The Block Australia | Game Shows | Curated | Channel only |
 | 412 | America's Next Top Model | Game Shows | Pluto | Full |
 | 413 | Project Runway (Australia) | Game Shows | Pluto | Full |
 | 414 | Survivor | Game Shows | Pluto | Full |
@@ -219,6 +219,12 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 417 | The Challenge | Game Shows | Pluto | Full |
 | 418 | The Masked Singer | Game Shows | Roku | Full |
 | 419 | Ink Master | Game Shows | Pluto | Full |
+| 420 | 24/7 Gameshows | Game Shows | Network 10 AU | Channel only |
+| 421 | BUZZR | Game Shows | Roku | Full |
+| 422 | Game Show Central | Game Shows | Pluto | Full |
+| 423 | The Celebrity Name Game Channel | Game Shows | Xumo | Full |
+| 424 | Family Feud Canada | Game Shows | Pluto | Full |
+| 425 | Pluto TV Game Shows | Game Shows | Pluto | Full |
 | 500 | American Crime Channel | Crime | Plex AU | Full |
 | 501 | Bloodline Detectives | Crime | Wurl | Full |
 | 502 | Cold Case Files by A&E | Crime | Pluto | Full |
