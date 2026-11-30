@@ -176,6 +176,12 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 417,The Challenge,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
 418,The Masked Singer,Game Shows,Competition / Reality,Full,Roku,,Active,Competition-format reality programming.
 419,Ink Master,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
+420,24/7 Gameshows,Game Shows,General Game Show Network,Channel only,Network 10 AU,,Active,Australian general game show channel.
+421,BUZZR,Game Shows,General Game Show Network,Full,Roku,Xumo / Tubi,Active,Classic television game shows.
+422,Game Show Central,Game Shows,General Game Show Network,Full,Tubi,Pluto,Active,Game Show Network competition and quiz programming.
+423,The Celebrity Name Game Channel,Game Shows,Major / Classic Game Shows,Full,Xumo,,Active,Celebrity guessing and word game programming.
+424,Family Feud Canada,Game Shows,Major / Classic Game Shows,Full,Pluto,,Active,Canadian edition of Family Feud.
+425,Pluto TV Game Shows,Game Shows,General Game Show Network,Full,Pluto,,Active,General game show and quiz programming.
 500,American Crime Channel,Crime,True Crime / Investigations,Full,Plex AU,,Active,"Crime, investigation, court, mystery or forensic programming."
 501,Bloodline Detectives,Crime,True Crime / Investigations,Full,Wurl,Pluto,Active,"Crime, investigation, court, mystery or forensic programming."
 502,Cold Case Files by A&E,Crime,True Crime / Investigations,Full,Pluto,,Active,"Crime, investigation, court, mystery or forensic programming."
