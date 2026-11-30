@@ -413,3 +413,8 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 #EXTINF:-1 tvg-id="Charge.us@SD" tvg-name="CHARGE!" group-title="Entertainment",CHARGE!
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+
+# 411: owner-confirmed The Block Australia on the former Xumo game-show feed.
+# Retain the observed working URL; do not inherit the unrelated Xumo channel EPG/logo.
+#EXTINF:-1 tvg-id="autv.the-block-australia" tvg-name="The Block Australia" group-title="Game Shows",The Block Australia
+https://live-content.xumo.com/3751/content/XM0Q1JM01ZZ1BC/26381968/master.m3u8
