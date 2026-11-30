@@ -213,6 +213,34 @@ def main():
     extras = []
     xml_channels = []
 
+    # Network 10 AU: select only the exact Gameshows service from the public
+    # catalogue; never use the broadcaster's HTML watch page as an HLS URL.
+    # A catalogue outage or absent entry must not interrupt the other channels.
+    try:
+        from urllib.request import urlopen
+        with urlopen("https://www.apsattv.com/10fast.m3u", timeout=8) as response:
+            ten_catalogue = response.read(2_000_000).decode("utf-8-sig")
+        ten_matches = [
+            (name, extinf, url)
+            for name, extinf, url in parse_entries(ten_catalogue)
+            if re.sub(r"[^a-z0-9]", "", name.casefold()) in
+               {"247gameshows", "gameshows", "10gameshows", "10247gameshows"}
+            and url.startswith("https://")
+        ]
+        if len(ten_matches) == 1:
+            _, extinf, url = ten_matches[0]
+            # Keep the source's channel ID and logo, but use AUTV's exact name.
+            m3u, xml = normalise("24/7 Gameshows", extinf, url)
+            m3u = re.sub(r'tvg-name="[^"]*"', 'tvg-name="24/7 Gameshows"', m3u, count=1)
+            xml["name"] = "24/7 Gameshows"
+            extras.append(m3u)
+            xml_channels.append(xml)
+            print("ADDED NETWORK 10 AU: 24/7 Gameshows")
+        else:
+            print("NETWORK 10 AU: 24/7 Gameshows absent or ambiguous in catalogue")
+    except (OSError, ValueError) as exc:
+        print(f"NETWORK 10 AU catalogue unavailable: {type(exc).__name__}")
+
     # Preserve the verified curated NXT stream ahead of newly discovered Pluto backups.
     # apply_guide.py retains the first matching logical channel.
     pinned_names = {"CW Presents WWE NXT"}
