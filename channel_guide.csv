@@ -167,7 +167,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 408,25 Words or Less,Game Shows,Major / Classic Game Shows,Full,Xumo,,Active,Game-show and competition programming.
 409,WipeoutXtra,Game Shows,Physical / Competition,Full,Plex AU,,Active,Physical competition and obstacle-course game-show programming.
 410,Robot Wars by Mech+,Game Shows,Physical / Competition,Full,Plex AU,,Active,Robot-combat competition channel featuring Robot Wars and related mechanical competition programming.
-411,Xumo Free Game Show TV,Game Shows,General Game Show Network,Full,Xumo,,Active,Game-show and competition programming.
+411,The Block Australia,Game Shows,Competition / Reality,Channel only,Curated,,Active,Australian renovation competition series; owner-confirmed existing stream.
 412,America's Next Top Model,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
 413,Project Runway (Australia),Game Shows,Competition / Reality,Full,Pluto,Curated (apsattv),Active,Competition-format reality programming.
 414,Survivor,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
@@ -176,6 +176,12 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 417,The Challenge,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
 418,The Masked Singer,Game Shows,Competition / Reality,Full,Roku,,Active,Competition-format reality programming.
 419,Ink Master,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
+420,24/7 Gameshows,Game Shows,General Game Show Network,Channel only,Network 10 AU,,Active,Australian general game show channel.
+421,BUZZR,Game Shows,General Game Show Network,Full,Roku,Xumo / Tubi,Active,Classic television game shows.
+422,Game Show Central,Game Shows,General Game Show Network,Full,Pluto,Tubi,Active,Game Show Network competition and quiz programming.
+423,The Celebrity Name Game Channel,Game Shows,Major / Classic Game Shows,Full,Xumo,,Active,Celebrity guessing and word game programming.
+424,Family Feud Canada,Game Shows,Major / Classic Game Shows,Full,Pluto,,Active,Canadian edition of Family Feud.
+425,Pluto TV Game Shows,Game Shows,General Game Show Network,Full,Pluto,,Active,General game show and quiz programming.
 500,American Crime Channel,Crime,True Crime / Investigations,Full,Plex AU,,Active,"Crime, investigation, court, mystery or forensic programming."
 501,Bloodline Detectives,Crime,True Crime / Investigations,Full,Wurl,Pluto,Active,"Crime, investigation, court, mystery or forensic programming."
 502,Cold Case Files by A&E,Crime,True Crime / Investigations,Full,Pluto,,Active,"Crime, investigation, court, mystery or forensic programming."
