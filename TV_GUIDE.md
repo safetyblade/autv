@@ -1,6 +1,6 @@
 # AUTV — TV guide and current channel directory
 
-Generated **1 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
+Generated **3 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
 The curated source lists **651 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
 
 ## Getting started
@@ -420,7 +420,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 804 | INFAST (Australia) | Entertainment | Curated | Full |
 | 805 | FilmRise Creators | Entertainment | Plex AU | Full |
 | 806 | Complex TV | Entertainment | Roku | Full |
-| 807 | Creator Television | Entertainment | Plex AU | Full |
+| 807 | Creator TV | Entertainment | Plex AU | Full |
 | 808 | Hot Ones | Entertainment | Plex AU | Full |
 | 809 | Mythical 24/7 | Entertainment | Plex AU | Full |
 | 810 | YoungHollywood | Entertainment | Curated | Full |
