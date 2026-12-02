@@ -200,6 +200,10 @@
     <display-name>CraftsyTV</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" />
   </channel>
+  <channel id="697140a85d851f5e69414688-67884bd6d37f2fd48d6220db">
+    <display-name>Creator TV</display-name>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" />
+  </channel>
   <channel id="697140a85d851f5e69414688-65e0c8c6d899afe817b9d224">
     <display-name>Cricket Gold</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" />
