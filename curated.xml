@@ -200,10 +200,6 @@
     <display-name>CraftsyTV</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" />
   </channel>
-  <channel id="697140a85d851f5e69414688-67884bd6d37f2fd48d6220db">
-    <display-name>Creator Television</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" />
-  </channel>
   <channel id="697140a85d851f5e69414688-65e0c8c6d899afe817b9d224">
     <display-name>Cricket Gold</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" />
@@ -835,10 +831,6 @@
   <channel id="697140a85d851f5e69414688-644b13a3a1c0a5b2024c8403">
     <display-name>Strongman Champions</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" />
-  </channel>
-  <channel id="697140a85d851f5e69414688-656fbbd6dbcce28c3a41741b">
-    <display-name>Surf Cinema</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png" />
   </channel>
   <channel id="697140a85d851f5e69414688-6227c215c9f485cc7afe8c41">
     <display-name>Surfer TV</display-name>
