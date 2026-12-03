@@ -288,10 +288,6 @@
     <display-name>Fifth Gear (UK)</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/2355a75e-cc71-4f8c-89bb-69587e8e4fc6/5thcd2457359e3d9e7c617b0296c36feb09OG_RDX_Color.png" />
   </channel>
-  <channel id="697140a85d851f5e69414688-606605549dbfca002d2ae877">
-    <display-name>Fight Network</display-name>
-    <icon src="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" />
-  </channel>
   <channel id="697140a85d851f5e69414688-68db6b54475aa6420c85f230">
     <display-name>FilmRise Creators</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/bf7b3f7d-f3d7-49e7-a2f6-f81ab380f737/FilmRise_Creators_1500x1000_Dark_Logo.png" />
@@ -367,10 +363,6 @@
   <channel id="697140a85d851f5e69414688-63489a771159f6a5ce819b7b">
     <display-name>Grjngo - Western Movies</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/0572c2c0-36cd-432f-8f7c-eabecb83f553/Grjngo-Westernfilme_logo_light_-_Toni_Newesil.png" />
-  </channel>
-  <channel id="697140a85d851f5e69414688-6a8786c4fa0d0293e2681b7c">
-    <display-name>GrowthDay Network</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png" />
   </channel>
   <channel id="697140a85d851f5e69414688-5f8746eabd529300418246d9">
     <display-name>GUSTOTV</display-name>
@@ -651,10 +643,6 @@
   <channel id="697140a85d851f5e69414688-68017ed20268b77d02a5f4bd">
     <display-name>PGA TOUR</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/eed7be0b-c44c-4afa-bfa4-66b9536ace9a/PGA_TOUR_PrimaryLogo_Color_RGB_Reverse_654_-_Lily_MorrisonRDX.png" />
-  </channel>
-  <channel id="697140a85d851f5e69414688-63ec0b739866d8d2120ac759">
-    <display-name>PickleTV</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png" />
   </channel>
   <channel id="697140a85d851f5e69414688-5f91c4ea96a391002df9a661">
     <display-name>pocket.watch Game-On</display-name>
