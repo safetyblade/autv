@@ -36,7 +36,6 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 211,HBO Boxing,Sport,Wrestling & Combat,Full,Xumo,,Active,"Combat-sports FAST channel featuring fights, events, highlights or archive programming."
 212,Top Rank Classics,Sport,Wrestling & Combat,Full,Roku,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 213,XFC TV,Sport,Wrestling & Combat,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
-214,Fight Network,Sport,Wrestling & Combat,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 215,Lucha Plus,Sport,Wrestling & Combat,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 216,MUTV,Sport,Football,Channel only,Curated,,Active,Manchester United club television. Brightcove/Fastly HLS tested playable in AUTV on an Australian device (6 Nov 2026); distribution authorisation and long-term source continuity not established.
 217,FIFA+,Sport,Football,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
@@ -69,7 +68,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 244,Tennis+,Sport,Racquet & Golf,Full,Plex AU,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 245,TennisChannel 2,Sport,Racquet & Golf,Full,Xumo,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 246,GolfPass,Sport,Racquet & Golf,Full,Pluto,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
-247,PickleTV,Sport,Racquet & Golf,Full,Plex AU,,Active,"Pickleball-focused sports channel featuring matches, highlights and related programming."
+247,PickleballTV,Sport,Racquet & Golf,Full,Xumo,Plex AU,Active,"Pickleball-focused sports channel featuring matches, highlights and related programming."
 248,PGA TOUR,Sport,Racquet & Golf,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 249,MODUS Super Series Darts,Sport,"Cue, Darts & Poker",Full,Pluto,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 250,Pluto TV Snooker 900,Sport,"Cue, Darts & Poker",Full,Pluto,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
@@ -106,7 +105,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 281,FTF Sports,Sport,General Sports,Full,Plex AU,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 282,SI TV,Sport,General Sports,Full,Pluto,Plex AU,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 283,Breaking Sports News,Sport,General Sports,Full,Plex AU,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
-284,Ryz Sports Network,Sport,General Sports,Full,Roku,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
+284,Ryz Sports Network,Sport,General Sports,Full,Xumo,Roku,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 285,Unbeaten Sports,Sport,General Sports,Full,Roku,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 286,ACC Digital Network,Sport,General Sports,Full,Xumo,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
 287,Big 12 Studios,Sport,General Sports,Full,Xumo,,Active,"Sports FAST channel featuring live events, archive coverage, highlights or sports programming."
@@ -152,7 +151,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 330,Universal Westerns,Movies,Westerns,Full,Curated,,Active,Movie-focused FAST channel with scheduled films or genre collections.
 331,Western Bound,Movies,Westerns,Full,Plex AU,,Active,Movie-focused FAST channel with scheduled films or genre collections.
 332,PopCorn Central,Movies,Specialty / Niche,Full,Roku,,Active,Movie and entertainment channel featuring a broad catalogue of films and selected series.
-333,Surf Cinema,Movies,Specialty / Niche,Full,Plex AU,,Active,Movie-focused FAST channel with scheduled films or genre collections.
+333,Surf Cinema,Movies,Specialty / Niche,Channel only,Samsung,Plex AU,Active,Movie-focused FAST channel with scheduled films or genre collections.
 334,CINEPRIDE,Movies,Specialty / Niche,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 335,The Asylum (Australia),Movies,Specialty / Niche,Full,Xumo,Curated (apsattv),Active,General entertainment FAST channel with mixed or broad programming.
 336,Trailers From Hell,Movies,Specialty / Niche,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
@@ -176,7 +175,6 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 417,The Challenge,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
 418,The Masked Singer,Game Shows,Competition / Reality,Full,Roku,,Active,Competition-format reality programming.
 419,Ink Master,Game Shows,Competition / Reality,Full,Pluto,,Active,Competition-format reality programming.
-420,24/7 Gameshows,Game Shows,General Game Show Network,Channel only,Network 10 AU,,Active,Australian general game show channel.
 421,BUZZR,Game Shows,General Game Show Network,Full,Roku,Xumo / Tubi,Active,Classic television game shows.
 422,Game Show Central,Game Shows,General Game Show Network,Full,Pluto,Tubi,Active,Game Show Network competition and quiz programming.
 423,The Celebrity Name Game Channel,Game Shows,Major / Classic Game Shows,Full,Xumo,,Active,Celebrity guessing and word game programming.
@@ -215,7 +213,6 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 531,Dog The Bounty Hunter,Crime,Police / Jail / Live Enforcement,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 532,Sheriffs: El Dorado County,Crime,Police / Jail / Live Enforcement,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 533,Court TV,Crime,Court / Legal,Full,Xumo,Pluto,Active,"Crime, investigation, court, mystery or forensic programming."
-534,Court TV Legendary Trials,Crime,Court / Legal,Full,Roku,,Active,"Crime, investigation, court, mystery or forensic programming."
 535,Law&Crime,Crime,Court / Legal,Full,Xumo,,Active,"Crime, investigation, court, mystery or forensic programming."
 536,Paternity Court,Crime,Court / Legal,Full,Roku,,Active,Court-reality channel focused on paternity disputes and relationship cases.
 537,The Judge Judy Channel,Crime,Court / Legal,Full,Pluto,,Active,Court-reality channel featuring Judge Judy episodes and legal disputes.
@@ -357,7 +354,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 783,Flashback 70s,Entertainment,Classic TV & Western Series,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 784,Electric Now,Entertainment,Broad Entertainment Networks,Full,Roku,,Active,"Broad entertainment channel featuring scripted series, action, genre and library programming."
 785,FilmRise British TV,Entertainment,Broad Entertainment Networks,Full,Roku,,Active,General entertainment FAST channel with mixed or broad programming.
-786,FilmRise Black TV,Entertainment,Broad Entertainment Networks,Full,Roku,,Active,General entertainment FAST channel with mixed or broad programming.
+786,FilmRise Black TV,Entertainment,Broad Entertainment Networks,Full,Tubi,Roku,Active,General entertainment FAST channel with mixed or broad programming.
 787,AfroLandTV,Entertainment,Broad Entertainment Networks,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 788,Grit Xtra,Entertainment,Broad Entertainment Networks,Full,Roku,,Active,General entertainment FAST channel with mixed or broad programming.
 789,Dove,Entertainment,Broad Entertainment Networks,Full,Roku,,Active,General entertainment FAST channel with mixed or broad programming.
@@ -404,7 +401,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 830,ChopperTown (Australia),Entertainment,Specialty Entertainment,Full,Curated,,Active,General entertainment FAST channel with mixed or broad programming.
 831,Fifth Gear (UK),Entertainment,Specialty Entertainment,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 832,Globetrotter,Entertainment,Specialty Entertainment,Full,Curated,,Active,General entertainment FAST channel with mixed or broad programming.
-833,GrowthDay Network,Entertainment,Specialty Entertainment,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
+833,GrowthDay Network,Entertainment,Specialty Entertainment,Channel only,Pluto,Plex AU,Active,General entertainment FAST channel with mixed or broad programming.
 834,Horse & Country,Entertainment,Specialty Entertainment,Full,Curated,,Active,General entertainment FAST channel with mixed or broad programming.
 835,Inside Outside,Entertainment,Specialty Entertainment,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 836,Journy,Entertainment,Specialty Entertainment,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
@@ -474,7 +471,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 1049,Obsessive Compulsive Cleaners,Reality & Lifestyle,Home / Property / Garden,Full,LG AU,Samsung GB,Active,British factual-reality series channel focused on extreme cleaning and household transformations.
 1050,Property Brothers,Reality & Lifestyle,Home / Property / Garden,Full,Pluto,,Active,"Lifestyle, food, home, garden, travel or renovation programming."
 1051,Smart Healthy Green Living,Reality & Lifestyle,Home / Property / Garden,Full,Curated,,Active,"Lifestyle, food, home, garden, travel or renovation programming."
-1052,Tastemade Home,Reality & Lifestyle,Home / Property / Garden,Full,Roku,,Active,"Lifestyle, food, home, garden, travel or renovation programming."
+1052,Tastemade Home,Reality & Lifestyle,Home / Property / Garden,Full,Xumo,Roku,Active,"Lifestyle, food, home, garden, travel or renovation programming."
 1053,The Bob Ross Channel,Reality & Lifestyle,Home / Property / Garden,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 1054,The Design Network,Reality & Lifestyle,Home / Property / Garden,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 1055,This Old House,Reality & Lifestyle,Home / Property / Garden,Full,Pluto,,Active,"Lifestyle, food, home, garden, travel or renovation programming."
@@ -623,7 +620,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 1250,Unspeakable,Kids & Animation,Youth Creator / Gaming,Full,Plex AU,,Active,"Youth creator channel featuring gaming, challenges and family-friendly entertainment."
 1251,Beyblade,Kids & Animation,Kids / Family Animation,Full,Plex GB,Plex AU,Active,Animated action and competitions featuring Beyblade spinning tops.
 1252,Y2Kids TV,Kids & Animation,Kids / Family Animation,Full,Pluto US,,Pending Test,Unverified regional FAST acquisition candidate.
-1300,Stingray Greatest Hits,Music,Hits / Pop / Decades,Full,Plex AU,,Active,"Music videos, performances or genre-based music programming."
+1300,Stingray Greatest Hits,Music,Hits / Pop / Decades,Channel only,Samsung,Plex AU,Active,"Music videos, performances or genre-based music programming."
 1301,Stingray Hit List,Music,Hits / Pop / Decades,Channel only,Xumo,Samsung,Active,"Music videos, performances or genre-based music programming."
 1302,Stingray Pop Adult,Music,Hits / Pop / Decades,Channel only,Samsung,Plex AU,Active,"Music videos, performances or genre-based music programming."
 1303,Stingray 2000s,Music,Hits / Pop / Decades,Channel only,Samsung,,Active,"Music videos, performances or genre-based music programming."

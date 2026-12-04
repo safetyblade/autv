@@ -10,3 +10,4 @@ Kartoon Channel!
 # Refresh trigger 23 Nov 2026: re-run after the 09:17 AEDT push-triggered runs were cancelled by the concurrency group before publishing.
 Game Show Central
 BUZZR
+FilmRise Black TV
