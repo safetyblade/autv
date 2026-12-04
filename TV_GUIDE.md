@@ -1,7 +1,7 @@
 # AUTV — TV guide and current channel directory
 
-Generated **3 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
-The curated source lists **651 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
+Generated **5 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
+The curated source lists **648 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
 
 ## Getting started
 
@@ -25,17 +25,17 @@ The channel streams are physically approved on the owner's Australian TV and pla
 | Category | Active channels |
 | --- | ---: |
 | News | 24 |
-| Sport | 96 |
+| Sport | 95 |
 | Movies | 36 |
-| Game Shows | 26 |
-| Crime | 44 |
+| Game Shows | 25 |
+| Crime | 43 |
 | Comedy | 44 |
 | Entertainment | 151 |
 | Reality & Lifestyle | 92 |
 | Factual | 58 |
 | Kids & Animation | 51 |
 | Music | 29 |
-| **Curated FAST/IPTV total** | **651** |
+| **Curated FAST/IPTV total** | **648** |
 
 The six Australian TV rows above are app-managed and not counted in this FAST/IPTV CSV total.
 
@@ -80,7 +80,6 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 211 | HBO Boxing | Sport | Xumo | Full |
 | 212 | Top Rank Classics | Sport | Roku | Full |
 | 213 | XFC TV | Sport | Plex AU | Full |
-| 214 | Fight Network | Sport | Plex AU | Full |
 | 215 | Lucha Plus | Sport | Plex AU | Full |
 | 216 | MUTV | Sport | Curated | Channel only |
 | 217 | FIFA+ | Sport | Plex AU | Full |
@@ -113,7 +112,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 244 | Tennis+ | Sport | Plex AU | Full |
 | 245 | TennisChannel 2 | Sport | Xumo | Full |
 | 246 | GolfPass | Sport | Pluto | Full |
-| 247 | PickleTV | Sport | Plex AU | Full |
+| 247 | PickleballTV | Sport | Xumo | Full |
 | 248 | PGA TOUR | Sport | Plex AU | Full |
 | 249 | MODUS Super Series Darts | Sport | Pluto | Full |
 | 250 | Pluto TV Snooker 900 | Sport | Pluto | Full |
@@ -150,7 +149,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 281 | FTF Sports | Sport | Plex AU | Full |
 | 282 | SI TV | Sport | Pluto | Full |
 | 283 | Breaking Sports News | Sport | Plex AU | Full |
-| 284 | Ryz Sports Network | Sport | Roku | Full |
+| 284 | Ryz Sports Network | Sport | Xumo | Full |
 | 285 | Unbeaten Sports | Sport | Roku | Full |
 | 286 | ACC Digital Network | Sport | Xumo | Full |
 | 287 | Big 12 Studios | Sport | Xumo | Full |
@@ -195,7 +194,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 330 | Universal Westerns | Movies | Curated | Full |
 | 331 | Western Bound | Movies | Plex AU | Full |
 | 332 | PopCorn Central | Movies | Roku | Full |
-| 333 | Surf Cinema | Movies | Plex AU | Full |
+| 333 | Surf Cinema | Movies | Samsung | Channel only |
 | 334 | CINEPRIDE | Movies | Plex AU | Full |
 | 335 | The Asylum (Australia) | Movies | Xumo | Full |
 | 336 | Trailers From Hell | Movies | Plex AU | Full |
@@ -219,7 +218,6 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 417 | The Challenge | Game Shows | Pluto | Full |
 | 418 | The Masked Singer | Game Shows | Roku | Full |
 | 419 | Ink Master | Game Shows | Pluto | Full |
-| 420 | 24/7 Gameshows | Game Shows | Network 10 AU | Channel only |
 | 421 | BUZZR | Game Shows | Roku | Full |
 | 422 | Game Show Central | Game Shows | Pluto | Full |
 | 423 | The Celebrity Name Game Channel | Game Shows | Xumo | Full |
@@ -258,7 +256,6 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 531 | Dog The Bounty Hunter | Crime | Plex AU | Full |
 | 532 | Sheriffs: El Dorado County | Crime | Plex AU | Full |
 | 533 | Court TV | Crime | Xumo | Full |
-| 534 | Court TV Legendary Trials | Crime | Roku | Full |
 | 535 | Law&Crime | Crime | Xumo | Full |
 | 536 | Paternity Court | Crime | Roku | Full |
 | 537 | The Judge Judy Channel | Crime | Pluto | Full |
@@ -399,7 +396,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 783 | Flashback 70s | Entertainment | Plex AU | Full |
 | 784 | Electric Now | Entertainment | Roku | Full |
 | 785 | FilmRise British TV | Entertainment | Roku | Full |
-| 786 | FilmRise Black TV | Entertainment | Roku | Full |
+| 786 | FilmRise Black TV | Entertainment | Tubi | Full |
 | 787 | AfroLandTV | Entertainment | Plex AU | Full |
 | 788 | Grit Xtra | Entertainment | Roku | Full |
 | 789 | Dove | Entertainment | Roku | Full |
@@ -446,7 +443,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 830 | ChopperTown (Australia) | Entertainment | Curated | Full |
 | 831 | Fifth Gear (UK) | Entertainment | Plex AU | Full |
 | 832 | Globetrotter | Entertainment | Curated | Full |
-| 833 | GrowthDay Network | Entertainment | Plex AU | Full |
+| 833 | GrowthDay Network | Entertainment | Pluto | Channel only |
 | 834 | Horse & Country | Entertainment | Curated | Full |
 | 835 | Inside Outside | Entertainment | Plex AU | Full |
 | 836 | Journy | Entertainment | Plex AU | Full |
@@ -516,7 +513,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 1049 | Obsessive Compulsive Cleaners | Reality & Lifestyle | LG AU | Full |
 | 1050 | Property Brothers | Reality & Lifestyle | Pluto | Full |
 | 1051 | Smart Healthy Green Living | Reality & Lifestyle | Curated | Full |
-| 1052 | Tastemade Home | Reality & Lifestyle | Roku | Full |
+| 1052 | Tastemade Home | Reality & Lifestyle | Xumo | Full |
 | 1053 | The Bob Ross Channel | Reality & Lifestyle | Plex AU | Full |
 | 1054 | The Design Network | Reality & Lifestyle | Plex AU | Full |
 | 1055 | This Old House | Reality & Lifestyle | Pluto | Full |
@@ -665,7 +662,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 1249 | Ryan and Friends | Kids & Animation | Plex AU | Full |
 | 1250 | Unspeakable | Kids & Animation | Plex AU | Full |
 | 1251 | Beyblade | Kids & Animation | Plex GB | Full |
-| 1300 | Stingray Greatest Hits | Music | Plex AU | Full |
+| 1300 | Stingray Greatest Hits | Music | Samsung | Channel only |
 | 1301 | Stingray Hit List | Music | Xumo | Channel only |
 | 1302 | Stingray Pop Adult | Music | Samsung | Channel only |
 | 1303 | Stingray 2000s | Music | Samsung | Channel only |
