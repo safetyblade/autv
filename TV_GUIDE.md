@@ -1,6 +1,6 @@
 # AUTV — TV guide and current channel directory
 
-Generated **5 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
+Generated **7 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
 The curated source lists **648 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
 
 ## Getting started
