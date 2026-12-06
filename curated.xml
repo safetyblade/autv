@@ -1080,6 +1080,10 @@
     <display-name>Counting Cars+</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/345642f1-edf4-4726-90e9-c6c5b44d3629/Counting_Cars_channel_logo_4c_1500x1000.png" />
   </channel>
+  <channel id="697140a85d851f5e69414688-5fc705d7598c41002da3d4dc">
+    <display-name>Daystar Television Network</display-name>
+    <icon src="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" />
+  </channel>
   <channel id="autv.don-t-tell-the-bride-au-geo">
     <display-name>Don&apos;t Tell The Bride (AU) Geo</display-name>
   </channel>
@@ -2304,6 +2308,10 @@
   <channel id="99951390">
     <display-name>PickleballTV</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99951390/168x168.png?type=color_onBlack" />
+  </channel>
+  <channel id="99951611">
+    <display-name>Ski &amp; Snowboard World Cup</display-name>
+    <icon src="https://image.xumo.com/v1/channels/channel/99951611/168x168.png?type=color_onBlack" />
   </channel>
   <channel id="400000294">
     <display-name>Watch AEW</display-name>
