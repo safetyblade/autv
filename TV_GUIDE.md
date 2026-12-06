@@ -1,7 +1,7 @@
 # AUTV — TV guide and current channel directory
 
 Generated **7 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
-The curated source lists **648 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
+The curated source lists **649 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
 
 ## Getting started
 
@@ -31,11 +31,11 @@ The channel streams are physically approved on the owner's Australian TV and pla
 | Crime | 43 |
 | Comedy | 44 |
 | Entertainment | 151 |
-| Reality & Lifestyle | 92 |
+| Reality & Lifestyle | 93 |
 | Factual | 58 |
 | Kids & Animation | 51 |
 | Music | 29 |
-| **Curated FAST/IPTV total** | **648** |
+| **Curated FAST/IPTV total** | **649** |
 
 The six Australian TV rows above are app-managed and not counted in this FAST/IPTV CSV total.
 
@@ -553,6 +553,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 1089 | Teen Mom | Reality & Lifestyle | Pluto | Full |
 | 1090 | The Osbournes | Reality & Lifestyle | Plex AU | Full |
 | 1091 | Counting Cars+ | Reality & Lifestyle | Plex AU | Full |
+| 1092 | Daystar Television Network | Reality & Lifestyle | Plex AU | Full |
 | 1100 | BBC Earth | Factual | Pluto | Full |
 | 1101 | Smithsonian Channel Selects | Factual | Pluto | Full |
 | 1102 | Documentary+ | Factual | Plex AU | Full |
