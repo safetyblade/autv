@@ -13,3 +13,13 @@ All candidates are unverified. Do not promote or replace working primaries until
 | #507 Dateline 24/7 | Tubi AU | Investigate alternate; preserve Xumo |
 
 No verified portable URLs or media-segment tests are recorded for these candidates. Do not bypass regional restrictions or authentication. Do not add alternate provider selections for active channels until primary precedence and fallback validation are proven. The weekly discovery scan remains read-only; this queue records separately approved maintenance.
+
+## Approved 7 December 2026
+
+| Channel | Candidate provider | Action |
+|---|---|---|
+| #297 Ski & Snowboard World Cup | Plex US/CA; Xumo; Roku | Pending Test; Xumo and Roku selections staged. Existing Plex refresh is AU/GB only. |
+| #299 Pluto TV Sports | Pluto UK | Pending Test; Pluto selection staged. |
+| #615 Jimmy Fallon TV | Samsung US | Pending Test; US-exclusive launch; existing Samsung refresh is AU only. |
+
+Sources: https://news.samsung.com/us/samsung-tv-nbcuniversal-jimmy-fallon-tv/ ; https://www.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america ; https://worker.ztrem.com/new-channels . No verified HLS or Australian playback. Resolve authorised regional acquisition before promotion; do not bypass restrictions.
