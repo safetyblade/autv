@@ -1,7 +1,7 @@
 # AUTV — TV guide and current channel directory
 
-Generated **7 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
-The curated source lists **652 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
+Generated **14 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
+The curated source lists **655 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
 
 ## Getting started
 
@@ -25,17 +25,17 @@ The channel streams are physically approved on the owner's Australian TV and pla
 | Category | Active channels |
 | --- | ---: |
 | News | 24 |
-| Sport | 97 |
-| Movies | 36 |
-| Game Shows | 25 |
-| Crime | 43 |
+| Sport | 96 |
+| Movies | 37 |
+| Game Shows | 26 |
+| Crime | 45 |
 | Comedy | 45 |
 | Entertainment | 151 |
 | Reality & Lifestyle | 93 |
 | Factual | 58 |
 | Kids & Animation | 51 |
 | Music | 29 |
-| **Curated FAST/IPTV total** | **652** |
+| **Curated FAST/IPTV total** | **655** |
 
 The six Australian TV rows above are app-managed and not counted in this FAST/IPTV CSV total.
 
@@ -163,7 +163,6 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 295 | LacrosseTV | Sport | Curated | Channel only |
 | 296 | Rugby Pass TV | Sport | Pluto | Full |
 | 297 | Ski & Snowboard World Cup | Sport | Plex US / CA | Full |
-| 299 | Pluto TV Sports | Sport | Pluto UK | Full |
 | 300 | MGM Presents | Movies | Xumo | Full |
 | 301 | Paramount Movie Channel | Movies | Pluto | Full |
 | 302 | Universal Movies | Movies | Xumo | Full |
@@ -200,6 +199,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 334 | CINEPRIDE | Movies | Plex AU | Full |
 | 335 | The Asylum (Australia) | Movies | Xumo | Full |
 | 336 | Trailers From Hell | Movies | Plex AU | Full |
+| 337 | John Wick FAST Channel | Movies | LG US | Full |
 | 400 | Family Feud | Game Shows | Xumo | Full |
 | 401 | Family Feud Classic | Game Shows | Xumo | Full |
 | 402 | The Price is Right | Game Shows | Pluto | Full |
@@ -225,6 +225,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 423 | The Celebrity Name Game Channel | Game Shows | Xumo | Full |
 | 424 | Family Feud Canada | Game Shows | Pluto | Full |
 | 425 | Pluto TV Game Shows | Game Shows | Pluto | Full |
+| 426 | America Says | Game Shows | LG US | Full |
 | 500 | American Crime Channel | Crime | Plex AU | Full |
 | 501 | Bloodline Detectives | Crime | Wurl | Full |
 | 502 | Cold Case Files by A&E | Crime | Pluto | Full |
@@ -268,6 +269,8 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 542 | FilmRise Mysteries | Crime | Roku | Full |
 | 545 | Universal Crime | Crime | Xumo | Full |
 | 546 | After the First 48 | Crime | Plex AU | Full |
+| 548 | The Shield / Rescue Me | Crime | LG US | Full |
+| 549 | Snapped \| Oxygen True Crime | Crime | Roku US | Full |
 | 600 | Cheers | Comedy | Pluto | Full |
 | 601 | Frasier | Comedy | Pluto | Full |
 | 602 | King of Queens | Comedy | Pluto | Full |
@@ -283,7 +286,6 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 612 | Whose Line Is It Anyway? | Comedy | Pluto | Full |
 | 613 | 8 Out of 10 Cats (Australia) | Comedy | Curated | Full |
 | 614 | Tosh.0 | Comedy | Pluto | Full |
-| 615 | Jimmy Fallon TV | Comedy | Samsung US | Full |
 | 616 | Comedy Central Pluto TV | Comedy | Pluto | Full |
 | 617 | Comedy Dynamics | Comedy | Xumo | Full |
 | 618 | Dry Bar Comedy (Australia) | Comedy | Curated | Full |
@@ -313,6 +315,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 642 | Mr. Bean | Comedy | Plex AU | Full |
 | 643 | Mr. Bean Live Action | Comedy | Plex AU | Full |
 | 644 | The Kids in the Hall | Comedy | Plex AU | Full |
+| 645 | Taskmaster | Comedy | LG US | Full |
 | 700 | BBC Drama | Entertainment | Xumo | Full |
 | 701 | Blue Bloods | Entertainment | Pluto | Full |
 | 702 | Criminal Minds | Entertainment | Pluto | Full |
