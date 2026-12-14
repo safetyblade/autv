@@ -156,6 +156,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 334,CINEPRIDE,Movies,Specialty / Niche,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 335,The Asylum (Australia),Movies,Specialty / Niche,Full,Xumo,Curated (apsattv),Active,General entertainment FAST channel with mixed or broad programming.
 336,Trailers From Hell,Movies,Specialty / Niche,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
+337,John Wick FAST Channel,Movies,Action,Full,LG US,,Active,Owner testing; upstream stream unresolved.
 400,Family Feud,Game Shows,Major / Classic Game Shows,Full,Xumo,,Active,Game-show and competition programming.
 401,Family Feud Classic,Game Shows,Major / Classic Game Shows,Full,Xumo,,Active,Game-show and competition programming.
 402,The Price is Right,Game Shows,Major / Classic Game Shows,Full,Pluto,,Active,Game-show and competition programming.
@@ -181,6 +182,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 423,The Celebrity Name Game Channel,Game Shows,Major / Classic Game Shows,Full,Xumo,,Active,Celebrity guessing and word game programming.
 424,Family Feud Canada,Game Shows,Major / Classic Game Shows,Full,Pluto,,Active,Canadian edition of Family Feud.
 425,Pluto TV Game Shows,Game Shows,General Game Show Network,Full,Pluto,,Active,General game show and quiz programming.
+426,America Says,Game Shows,Game Shows,Full,LG US,,Active,Owner testing; upstream stream unresolved.
 500,American Crime Channel,Crime,True Crime / Investigations,Full,Plex AU,,Active,"Crime, investigation, court, mystery or forensic programming."
 501,Bloodline Detectives,Crime,True Crime / Investigations,Full,Wurl,Pluto,Active,"Crime, investigation, court, mystery or forensic programming."
 502,Cold Case Files by A&E,Crime,True Crime / Investigations,Full,Pluto,,Active,"Crime, investigation, court, mystery or forensic programming."
@@ -218,13 +220,15 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 536,Paternity Court,Crime,Court / Legal,Full,Roku,,Active,Court-reality channel focused on paternity disputes and relationship cases.
 537,The Judge Judy Channel,Crime,Court / Legal,Full,Pluto,,Active,Court-reality channel featuring Judge Judy episodes and legal disputes.
 538,Judge Nosey,Crime,Court / Legal,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
-539,Dr. G: Medical Examiner,Crime,Forensic / Medical,Full,Roku,,Active,"Crime, investigation, court, mystery or forensic programming."
+539,Dr. G: Medical Examiner,Crime,Forensic / Medical,Full,Roku,Pluto US (unverified),Active,"Crime, investigation, court, mystery or forensic programming."
 540,Cagney & Lacey,Crime,Crime Drama / Mystery,Full,Pluto,,Active,"Crime, investigation, court, mystery or forensic programming."
 541,Diagnosis Murder,Crime,Crime Drama / Mystery,Full,Pluto,,Active,Crime-drama series channel centred on the Diagnosis Murder franchise.
 542,FilmRise Mysteries,Crime,Crime Drama / Mystery,Full,Roku,,Active,"Crime, investigation, court, mystery or forensic programming."
 545,Universal Crime,Crime,Crime Drama / Mystery,Full,Xumo,,Active,"Crime, investigation, court, mystery or forensic programming."
 546,After the First 48,Crime,True Crime / Investigations,Full,Plex AU,,Active,True-crime documentary coverage following investigations after the initial 48 hours.
 547,True Crime UK,Crime,True Crime / Investigations,Full,Rakuten UK,,Pending Test,Unverified regional FAST acquisition candidate.
+548,The Shield / Rescue Me,Crime,Crime Drama,Full,LG US,,Active,Owner testing; upstream stream unresolved.
+549,Snapped | Oxygen True Crime,Crime,True Crime / Investigations,Full,Roku US,Prime Video US,Active,Owner testing; upstream stream unresolved.
 600,Cheers,Comedy,Major / Modern Sitcoms,Full,Pluto,,Active,"Comedy, sitcom or stand-up programming."
 601,Frasier,Comedy,Major / Modern Sitcoms,Full,Pluto,,Active,"Comedy, sitcom or stand-up programming."
 602,King of Queens,Comedy,Major / Modern Sitcoms,Full,Pluto,,Active,"Comedy, sitcom or stand-up programming."
@@ -269,6 +273,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 642,Mr. Bean,Comedy,Major / Modern Sitcoms,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 643,Mr. Bean Live Action,Comedy,Major / Modern Sitcoms,Full,Plex AU,,Active,General entertainment FAST channel with mixed or broad programming.
 644,The Kids in the Hall,Comedy,Sketch / Panel / Variety,Full,Plex AU,,Active,Adult sketch-comedy channel featuring The Kids in the Hall.
+645,Taskmaster,Comedy,Sketch / Panel / Variety,Full,LG US,,Active,Owner testing; upstream stream unresolved.
 700,BBC Drama,Entertainment,Drama & Action Series,Full,Xumo,,Active,"Scripted drama, action or series programming."
 701,Blue Bloods,Entertainment,Drama & Action Series,Full,Pluto,,Active,"Scripted drama, action or series programming."
 702,Criminal Minds,Entertainment,Drama & Action Series,Full,Pluto,,Active,"Scripted drama, action or series programming."
