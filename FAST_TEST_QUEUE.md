@@ -25,3 +25,7 @@ No verified portable URLs or media-segment tests are recorded for these candidat
 Sources: https://news.samsung.com/us/samsung-tv-nbcuniversal-jimmy-fallon-tv/ ; https://www.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america ; https://worker.ztrem.com/new-channels . No verified HLS or Australian playback. Resolve authorised regional acquisition before promotion; do not bypass restrictions.
 
 Owner authorised activation before device verification for the three December candidates. Publication still requires a resolved upstream stream; activation does not certify playback.
+
+## Approved 14 December 2026
+
+Active for owner testing: #337 John Wick FAST Channel, #426 America Says, #548 The Shield / Rescue Me, #645 Taskmaster (LG US); #549 Snapped | Oxygen True Crime (Roku US). Selected in existing provider lists; LG refresh currently AU only and US playlist retrieval not verified. Roku upstream checked and Snapped absent. #539 Dr. G Pluto US official listing https://app-windows.pluto.tv/us/watch/live-tv/32806/ confirmed, but current inspected Pluto upstream lacks matching entry. Roku primary retained; no Pluto selection added because it would take precedence. No manifest or segment tests; no regional restriction bypass. LG announcement https://www.lg.com/us/newsroom/media-entertainment/whats-new-on-lg-channels-in-december ; Snapped announcement https://investors.versantmedia.com/node/7656/pdf .
