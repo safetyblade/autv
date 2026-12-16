@@ -2061,6 +2061,10 @@
     <display-name>BUZZR</display-name>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/562baf35c5da56cc91cdea41537b43f9/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1654733081445_BUZZR_ROKU_HUD-MONO_260X147-2021RB.png" />
   </channel>
+  <channel id="fce0a9a6ddc2ab7d44ecfea7037180b3">
+    <display-name>Ski &amp; Snowboard World Cup</display-name>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/fce0a9a6ddc2ab7d44ecfea7037180b3/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004568042_S_SWC_HUD_logo_260x147_centre_aligned.png" />
+  </channel>
   <channel id="99951253">
     <display-name>NBC Sports NOW</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99951253/168x168.png?type=color_onBlack" />
