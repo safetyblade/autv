@@ -1,6 +1,6 @@
 # AUTV — TV guide and current channel directory
 
-Generated **14 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
+Generated **22 December 2026** from `channel_guide.csv` and `AustralianLiveChannels.kt`.
 The curated source lists **655 active FAST/IPTV channels**. The published playlist can have fewer streams during upstream disruptions. A listed source is not proof of working audio/video, distribution permission or current EPG data.
 
 ## Getting started
@@ -67,7 +67,7 @@ The six Australian TV rows above are app-managed and not counted in this FAST/IP
 | 121 | Yahoo Finance | News | Plex AU | Full |
 | 122 | The Weather Network | News | Pluto | Full |
 | 123 | WeatherSpy | News | Plex AU | Full |
-| 200 | Watch AEW | Sport | Tubi | Channel only |
+| 200 | Watch AEW | Sport | Roku | Channel only |
 | 201 | CW Presents WWE NXT | Sport | Curated | Full |
 | 202 | TNA Wrestling Channel | Sport | Roku | Channel only |
 | 204 | UFC | Sport | Plex AU | Full |
