@@ -23,7 +23,7 @@ Channel number,Channel name,Genre,Subgenre,EPG,Source,Alternate source,Status,De
 121,Yahoo Finance,News,Business / Finance,Full,Plex AU,,Active,"Rolling news, current affairs, weather or business coverage."
 122,The Weather Network,News,Weather,Full,Pluto,,Active,"Rolling news, current affairs, weather or business coverage."
 123,WeatherSpy,News,Weather,Full,Plex AU,,Active,"Rolling news, current affairs, weather or business coverage."
-200,Watch AEW,Sport,Wrestling & Combat,Channel only,Tubi,Roku,Active,24/7 AEW FAST channel. Tubi remains primary; Roku carries the same feed as a tested fallback.
+200,Watch AEW,Sport,Wrestling & Combat,Channel only,Roku,Tubi,Active,24/7 AEW FAST channel. Roku recovery trial; Tubi retained as catalogue fallback pending Australian playback acceptance.
 201,CW Presents WWE NXT,Sport,Wrestling & Combat,Full,Curated,Roku / Pluto US (unverified),Active,WWE NXT FAST channel carrying current-era NXT archive programming.
 202,TNA Wrestling Channel,Sport,Wrestling & Combat,Channel only,Roku,Pluto US,Active,TNA Wrestling FAST channel using Roku as primary test source; Pluto US retained as alternate.
 204,UFC,Sport,Wrestling & Combat,Full,Plex AU,,Active,Combat-sports channel featuring UFC programming and fight content.
