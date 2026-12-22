@@ -133,6 +133,10 @@ def run(probe=True):
         current_entry = current.get(key(target))
         guide = approved.get(key(target))
         matches = candidates.get(target, [])
+        # Compare the reported failed AEW primary with its current provider alternatives.
+        # Probe the published URL read-only; never emit tokens or modify publication.
+        if target == "Watch AEW" and current_entry:
+            tasks.append((target, {"source": "published", **current_entry}, guide, True))
         dedup = set()
         for entry in matches:
             signature = (entry["source"], entry["url"])
@@ -156,7 +160,8 @@ def run(probe=True):
                 test_results.append({"channel": target, "source": e["source"],
                                      "source_host": urlsplit(e["url"]).hostname,
                                      "tvg_id": e["id"], "status": fut.result(),
-                                     "role": "FALLBACK_CANDIDATE" if guide else "NEW_TRIAL_CANDIDATE",
+                                     "role": ("PUBLISHED_PRIMARY" if e["source"] == "published" else
+                                              "FALLBACK_CANDIDATE" if guide else "NEW_TRIAL_CANDIDATE"),
                                      "primary_preserved": bool(has_primary)})
     test_results.sort(key=lambda r: (r["channel"], r["source"]))
     return {"generated_at_utc": datetime.now(timezone.utc).isoformat(),
