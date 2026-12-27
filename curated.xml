@@ -1068,86 +1068,109 @@
     <display-name>Daystar Television Network</display-name>
     <icon src="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" />
   </channel>
-  <channel id="autv.don-t-tell-the-bride-au-geo">
-    <display-name>Don&apos;t Tell The Bride (AU) Geo</display-name>
+  <channel id="AU9000039Z">
+    <display-name>Don&apos;t Tell The Bride</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU9000039Z_20260812T040704SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.project-runway-australia">
-    <display-name>Project Runway (Australia)</display-name>
+  <channel id="AU21000024J">
+    <display-name>Project Runway</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU21000024J_20260812T043841SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.8-out-of-10-cats-australia">
-    <display-name>8 Out of 10 Cats (Australia)</display-name>
+  <channel id="AU90000946">
+    <display-name>8 Out of 10 Cats</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU90000946_20260812T043322SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.pointless-australia">
-    <display-name>Pointless (Australia)</display-name>
+  <channel id="AUBD1800008CS">
+    <display-name>Pointless</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBD1800008CS_20260812T043830SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.anger-management-australia">
-    <display-name>Anger Management (Australia)</display-name>
+  <channel id="AUBC4100002O7">
+    <display-name>Anger Management</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBC4100002O7_20260812T043328SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.mr-bean-animated-australia">
-    <display-name>Mr Bean Animated (Australia)</display-name>
+  <channel id="AU9000078T">
+    <display-name>Mr Bean Animated</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU9000078T_20260812T040955SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.dry-bar-comedy-australia">
-    <display-name>Dry Bar Comedy (Australia)</display-name>
+  <channel id="AUBA39000014J">
+    <display-name>Dry Bar Comedy</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA39000014J_20260812T042900SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.the-asylum-australia">
-    <display-name>The Asylum (Australia)</display-name>
+  <channel id="AUBA3900018QY">
+    <display-name>The Asylum</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA3900018QY_20260812T043228SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.choppertown-australia">
-    <display-name>ChopperTown (Australia)</display-name>
+  <channel id="AUBA3900021BP">
+    <display-name>Choppertown</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA3900021BP_20260812T042851SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.infast-australia">
-    <display-name>INFAST (Australia)</display-name>
+  <channel id="AUBC41000012Y">
+    <display-name>Haunt TV</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBC41000012Y_20260812T043514SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.haunt-tv-australia">
-    <display-name>Haunt TV (Australia)</display-name>
+  <channel id="AU2100004Q9">
+    <display-name>Escape to the Country</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2100004Q9_20260818T054649SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.escape-to-the-country-australia">
-    <display-name>Escape to the Country (Australia)</display-name>
+  <channel id="AUBA40000076T">
+    <display-name>Outdoor Channel</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA40000076T_20260812T043120SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.outdoor-channel-australia-geo">
-    <display-name>Outdoor Channel (Australia) Geo</display-name>
+  <channel id="AUBA4000018GK">
+    <display-name>Pet Club TV</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA4000018GK_20260812T043138SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.pet-club-tv-australia">
-    <display-name>Pet Club TV (Australia)</display-name>
+  <channel id="AUBA3500008Z2">
+    <display-name>INWILD</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA3500008Z2_20260812T043025SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.inwild-australia">
-    <display-name>INWILD (Australia)</display-name>
+  <channel id="AUBA3500007VY">
+    <display-name>INWONDER</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA3500007VY_20260812T043030SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.inwonder-australia">
-    <display-name>INWONDER (Australia)</display-name>
+  <channel id="AU120000395">
+    <display-name>Unsolved Mysteries</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU120000395_20260812T044005SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.unsolved-mysteries-australia">
-    <display-name>Unsolved Mysteries (Australia)</display-name>
+  <channel id="AUBC4100003AT">
+    <display-name>NatureTime</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBC4100003AT_20260812T043745SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.naturetime-australia">
-    <display-name>Naturetime (Australia)</display-name>
-  </channel>
-  <channel id="autv.stingray-classic-rock">
+  <channel id="AU130000161">
     <display-name>Stingray Classic Rock</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU130000161_20260812T043909SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.stingray-hit-list">
-    <display-name>Stingray Hit list</display-name>
+  <channel id="AU1900001HV">
+    <display-name>Stingray Hit List</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1900001HV_20260812T041219SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.stingray-pop-adult">
+  <channel id="AU1900002CX">
     <display-name>Stingray Pop Adult</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1900002CX_20260812T041226SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.stingray-2000s">
+  <channel id="AU19000037M">
     <display-name>Stingray 2000s</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU19000037M_20260812T043903SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.stingray-easy-listening">
+  <channel id="AU13000032X">
     <display-name>Stingray Easy Listening</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU13000032X_20260812T041205SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.kartoon-channel-australia">
-    <display-name>Kartoon Channel (Australia)</display-name>
+  <channel id="AUBA4000019QL">
+    <display-name>Kartoon Channel</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA4000019QL_20260812T043041SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.stingray-spa">
-    <display-name>Stingray Spa</display-name>
+  <channel id="AU1300004RS">
+    <display-name>Stingray SPA</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1300004RS_20260812T041232SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.stingray-greatest-hits">
-    <display-name>Stingray Greatest Hits</display-name>
+  <channel id="AU2700001N5">
+    <display-name>Pokémon</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2700001N5_20261013T051318SQUARE.png&amp;h=250" />
   </channel>
-  <channel id="autv.surf-cinema-australia">
-    <display-name>Surf Cinema (Australia)</display-name>
+  <channel id="AU1700010CS">
+    <display-name>BABY SHARK TV</display-name>
+    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1700010CS_20261006T041907SQUARE.png&amp;h=250" />
   </channel>
   <channel id="autv.105-news24-now">
     <display-name>105 News24 Now</display-name>
