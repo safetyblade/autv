@@ -1908,10 +1908,6 @@
     <display-name>Penn &amp; Teller: Fool Us</display-name>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/395e5ab16c63e8c58af0680395af35a6/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783457535885_penn_teller_fool_us_logo_hud.png" />
   </channel>
-  <channel id="34b686f999ecaacfbcd91bb5195c3124">
-    <display-name>The Masked Singer</display-name>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/34b686f999ecaacfbcd91bb5195c3124/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1739302196547_MS_ROKU_HUD_Logo_2.png" />
-  </channel>
   <channel id="dead0e7a46da533c94c61c8710ef3418">
     <display-name>FilmRise British TV</display-name>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/dead0e7a46da533c94c61c8710ef3418/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766001306928_RokuChannel_FilmRiseBritishTV_HUD_Logo_260x147.png" />
@@ -2051,10 +2047,6 @@
   <channel id="b182852fa5860ed0017de42c7b9ce05a">
     <display-name>Nature Moments</display-name>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b182852fa5860ed0017de42c7b9ce05a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1735672320363_NatureMoments_Roku_HUD_260x147_centeraligned.png" />
-  </channel>
-  <channel id="b5cde121f98257329346020e2a60295a">
-    <display-name>Moonbug Kids</display-name>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b5cde121f98257329346020e2a60295a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1684954939211_MOONBUG_ROKU_LOGO_EPG_2023MONO.png" />
   </channel>
   <channel id="a3c405bfca9b525983054aa761b10dfb">
     <display-name>Super Mario Brothers</display-name>
