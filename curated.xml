@@ -2108,6 +2108,10 @@
     <display-name>Hi-Yah!</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99991302/168x168.png?type=color_onBlack" />
   </channel>
+  <channel id="99991312">
+    <display-name>Gravitas Movies</display-name>
+    <icon src="https://image.xumo.com/v1/channels/channel/99991312/168x168.png?type=color_onBlack" />
+  </channel>
   <channel id="99991621">
     <display-name>Universal Movies</display-name>
     <icon src="https://image.xumo.com/v1/channels/channel/99991621/168x168.png?type=color_onBlack" />
